@@ -17,4 +17,4 @@ In this book, we follow Agnes: a selfless widow who has devoted her life to runn
 
 I think the world would be better if the things we wanted most were so sweet (quite literally!). Now I want to wander the blustery streets of Montreal with Sam. I remember our old Ithaca days and nights, tromping in the snow, slipping and falling in my apartment parking lot. I remember walking around Ann Arbor in December, under the soft snow illuminated by yellow street lamps and white Christmas tree lights, when the snow dampens the noise and makes me feel cozy and safe and nostalgic. *Agnes Aubert's Mystical Cat Shelter*  made me feel a bt like this.
 
-{{< figure src="https://cdn.thestorygraph.com/0jt23wxusezdilu5yefuoqske8g0" alt="Cover of Murder by Memory" width="300" >}}
+{{< figure src="https://cdn.thestorygraph.com/0jt23wxusezdilu5yefuoqske8g0" alt="Cover of Agnes Aubert" width="300" >}}
