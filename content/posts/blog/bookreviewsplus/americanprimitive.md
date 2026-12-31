@@ -2,7 +2,7 @@
 date = '2026-09-05T22:09:16-08:20'
 draft = false
 title = 'Book Review: American Primitive by Mary Oliver'
-tags = ['Books','Poetry','Nonfiction']
+tags = ['Books','Poetry','Nonfiction','Classic','Cozy']
 +++
 
 # *American Primitive* by Mary Oliver
