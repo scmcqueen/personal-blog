@@ -1,7 +1,7 @@
 +++
 date = '2026-06-14T20:52:49-07:00'
 draft = false
-title = 'Book Review:The Fall of Hyperion by Dan Simmons'
+title = 'Book Review: The Fall of Hyperion by Dan Simmons'
 tags = ['Books','Classic','SciFi']
 +++
 
