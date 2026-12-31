@@ -5,7 +5,7 @@ title = 'Book Review: The Tapestry of Fate by Shannon Chakraborty'
 tags = ['Books','Fantasy','Historical']
 +++
 
-# The Tapestry of Fate by Shannon Chakraborty
+# *The Tapestry of Fate* by Shannon Chakraborty
 Amina, Amina. You do it again. Tasked with her third transgression from the Peri Peris: a cursed spindle, held by a sorcerer queen on an unescapable island prison. A classic, simple task! Life is never simple. Marjana, Amina's most precious boon, is beginning to resent her mother's frequent trips away. Amina's mother & brother have even stronger negative feelings about it. Her personal life is falling apart. 
 
 But this story is not solely about Amina's familial foibles, but instead about her piratical exploits:
